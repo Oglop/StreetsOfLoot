@@ -1,0 +1,138 @@
+extends Node
+
+enum DIRECTIONS {
+	RIGHT,
+	RIGHT_UP,
+	UP,
+	LEFT_UP,
+	LEFT,
+	LEFT_DOWN,
+	DOWN,
+	RIGHT_DOWN
+}
+
+enum TILE_SETS {
+	NONE,
+	PLASTER,
+	BRICK,
+	STONE,
+	DARK
+}
+
+enum KID_TYPES {
+	NONE,
+	NERDY,
+	POPULAR,
+	ROUGH,
+	JOCK,
+	LONER,
+	CRY_BABY
+}
+
+enum ENEMY_TYPE {
+	HIPPIE,
+	HOMELESS,
+	BULLY,
+	KAREN,
+	OFFICER,
+	COACH,
+	DOG,
+	CAT,
+	RACOON,
+	GREY,
+	ROUGE_MOWER
+}
+
+enum FACTION {
+	LAW,
+	ALIEN,
+	ANIMALS,
+	STREET_PEOPLE,
+	DEMONS,
+	BUGS
+}
+
+enum STATUS_EFFECTS {
+	STUNNED,
+	BLEEDING,
+	BURNING,
+	STINKY,
+	DEVASTATED
+}
+
+enum WEAPON_TYPE {
+	NONE,
+	MELEE,
+	RANGED,
+	SPECIAL
+}
+
+enum SPAWN_TYPE {
+	ENEMY
+}
+
+enum MAP_TYPES {
+	CITY,
+	PARK,
+	SEWER,
+	ALIEN_BASE,
+	DREAM_LANDS
+}
+
+enum EQUIPMENT_SLOTS {
+	NONE,
+	HEAD,
+	FACE,
+	OFF_HAND,
+	WEAPON_HAND,
+	LEGS,
+	FEET,
+	BODY
+}
+
+func textToEquipmentSlot(value:String) -> EQUIPMENT_SLOTS:
+	match value:
+		"HEAD": return EQUIPMENT_SLOTS.HEAD
+		"FACE": return EQUIPMENT_SLOTS.FACE
+		"OFF_HAND": return EQUIPMENT_SLOTS.OFF_HAND
+		"WEAPON_HAND": return EQUIPMENT_SLOTS.WEAPON_HAND
+		"LEGS": return EQUIPMENT_SLOTS.LEGS
+		"FEET": return EQUIPMENT_SLOTS.FEET
+		"BODY": return EQUIPMENT_SLOTS.BODY
+		_: return EQUIPMENT_SLOTS.NONE
+
+func equipmentSlotToText(value:EQUIPMENT_SLOTS) -> String:
+	match value:
+		EQUIPMENT_SLOTS.HEAD: return "HEAD"
+		EQUIPMENT_SLOTS.FACE: return "FACE"
+		EQUIPMENT_SLOTS.OFF_HAND: return "OFF_HAND"
+		EQUIPMENT_SLOTS.WEAPON_HAND: return "WEAPON_HAND"
+		EQUIPMENT_SLOTS.LEGS: return "LEGS"
+		EQUIPMENT_SLOTS.FEET: return "FEET"
+		EQUIPMENT_SLOTS.BODY: return "BODY"
+		_: return ""
+
+func kidTypeToText(type:KID_TYPES) -> String:
+	match type:
+		KID_TYPES.NERDY: return "NERDY"
+		KID_TYPES.POPULAR: return "POPULAR"
+		KID_TYPES.ROUGH: return "ROUGH"
+		KID_TYPES.JOCK: return "JOCK"
+		KID_TYPES.LONER: return "LONER"
+		KID_TYPES.CRY_BABY: return "CRY_BABY"
+		_: return "NONE"
+		
+func enemyTypeToText(type:Enums.ENEMY_TYPE) -> String:
+	match type:
+		Enums.ENEMY_TYPE.HIPPIE: return "HIPPIE"
+		Enums.ENEMY_TYPE.HOMELESS: return "HOMELESS"
+		Enums.ENEMY_TYPE.BULLY: return "BULLY"
+		Enums.ENEMY_TYPE.KAREN: return "KAREN"
+		Enums.ENEMY_TYPE.OFFICER: return "OFFICER"
+		Enums.ENEMY_TYPE.COACH: return "COACH"
+		Enums.ENEMY_TYPE.DOG: return "DOG"
+		Enums.ENEMY_TYPE.CAT: return "CAT"
+		Enums.ENEMY_TYPE.RACOON: return "RACOON"
+		Enums.ENEMY_TYPE.GREY: return "GREY"
+		Enums.ENEMY_TYPE.ROUGE_MOWER: return "ROUGE_MOWER"
+		_: return "NONE"

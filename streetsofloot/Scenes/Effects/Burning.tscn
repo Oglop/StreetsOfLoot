@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3 uid="uid://b26204o1nbybk"]
+
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="1_wg62q"]
+[ext_resource type="Script" uid="uid://bepid2435uv5" path="res://Scripts/Effects/burning.gd" id="2_s1geo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s1geo"]
+atlas = ExtResource("1_wg62q")
+region = Rect2(144, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7k7h1"]
+atlas = ExtResource("1_wg62q")
+region = Rect2(160, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_plsbk"]
+atlas = ExtResource("1_wg62q")
+region = Rect2(176, 144, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nvqmy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s1geo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7k7h1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_plsbk")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Burning" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_nvqmy")
+autoplay = "default"
+frame_progress = 0.780525
+offset = Vector2(8, 8)
+script = ExtResource("2_s1geo")

@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://buloou0jwk034"]
+
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="1_7x0lm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kugdl"]
+atlas = ExtResource("1_7x0lm")
+region = Rect2(48, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l13ik"]
+atlas = ExtResource("1_7x0lm")
+region = Rect2(48, 160, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_llumu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kugdl")
+}],
+"loop": true,
+"name": &"disabled",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l13ik")
+}],
+"loop": true,
+"name": &"enabled",
+"speed": 5.0
+}]
+
+[node name="NextIcon" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_llumu")
+animation = &"disabled"

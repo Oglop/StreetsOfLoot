@@ -1,0 +1,85 @@
+[gd_scene load_steps=9 format=3 uid="uid://c68chjamgo4aw"]
+
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="1_hs43c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0ttd"]
+atlas = ExtResource("1_hs43c")
+region = Rect2(32, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hs43c"]
+atlas = ExtResource("1_hs43c")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vp1ff"]
+atlas = ExtResource("1_hs43c")
+region = Rect2(16, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jnpuf"]
+atlas = ExtResource("1_hs43c")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ha1od"]
+atlas = ExtResource("1_hs43c")
+region = Rect2(16, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dv2g7"]
+atlas = ExtResource("1_hs43c")
+region = Rect2(32, 64, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s0ttd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0ttd")
+}],
+"loop": true,
+"name": &"cry_baby",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hs43c")
+}],
+"loop": true,
+"name": &"jock",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vp1ff")
+}],
+"loop": true,
+"name": &"loner",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jnpuf")
+}],
+"loop": true,
+"name": &"nerdy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ha1od")
+}],
+"loop": true,
+"name": &"popular",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dv2g7")
+}],
+"loop": true,
+"name": &"rough",
+"speed": 5.0
+}]
+
+[node name="CharacterTypeIcon" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(8, 8)
+sprite_frames = SubResource("SpriteFrames_s0ttd")
+animation = &"jock"

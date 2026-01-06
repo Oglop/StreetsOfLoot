@@ -1,0 +1,123 @@
+{
+	"HIPPIE": {
+		"name":"Hippie",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"HOMELESS": {
+		"name":"Homeseeker",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"BULLY": {
+		"name":"Bully",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"KAREN": {
+		"name":"Karen",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"OFFICER": {
+		"name":"Officer",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"COACH": {
+		"name":"Coach",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"DOG": {
+		"name":"Dog",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"CAT": {
+		"name":"Cat",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"RACOON": {
+		"name":"Racoon",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"GREY": {
+		"name":"Grey",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	},
+	"ROUGE_MOWER": {
+		"name":"Rouge mower",
+		"health": 0,
+		"stamina": 0,
+		"xp": 0,
+		"attack": 0,
+		"defence": 0,
+		"initiative": 0,
+		"faction": "",
+		"level": 1
+	}
+}

@@ -1,0 +1,378 @@
+[gd_scene load_steps=12 format=3 uid="uid://dol31olor00rc"]
+
+[ext_resource type="Script" uid="uid://caonlhippm8bu" path="res://Scripts/Menus/characterCreation.gd" id="1_m0cop"]
+[ext_resource type="Theme" uid="uid://c2wn4hgv4y8u" path="res://Media/Theme/BoxTheme.tres" id="2_xk140"]
+[ext_resource type="PackedScene" uid="uid://c68chjamgo4aw" path="res://Scenes/Menus/CharacterTypeIcon.tscn" id="3_pbpip"]
+[ext_resource type="PackedScene" uid="uid://buloou0jwk034" path="res://Scenes/Menus/NextIcon.tscn" id="3_vcvte"]
+[ext_resource type="PackedScene" uid="uid://di3gj65p6r0qn" path="res://Scenes/Menus/16x16Selector.tscn" id="4_vy0xg"]
+[ext_resource type="PackedScene" uid="uid://cyemsfma1lcai" path="res://Scenes/Menus/PlusIcon.tscn" id="5_2eon5"]
+[ext_resource type="PackedScene" uid="uid://c6a4dmud5oc5f" path="res://Scenes/Menus/PreviousIcon.tscn" id="6_4cmnb"]
+[ext_resource type="PackedScene" uid="uid://baqbw765ebljq" path="res://Scenes/Menus/MinusIcon.tscn" id="6_4hwpe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vcvte"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vy0xg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2eon5"]
+radius = 6.0
+
+[node name="CharacterCreation" type="Node2D"]
+script = ExtResource("1_m0cop")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = 605.0
+offset_top = 358.0
+offset_right = 1067.0
+offset_bottom = 656.0
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(160, 80)
+zoom = Vector2(2, 2)
+
+[node name="Container" type="PanelContainer" parent="."]
+offset_right = 644.0
+offset_bottom = 172.0
+mouse_filter = 2
+theme = ExtResource("2_xk140")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Container"]
+layout_mode = 2
+
+[node name="TypeSelect" type="Panel" parent="Container/HBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+mouse_filter = 1
+
+[node name="Label" type="Label" parent="Container/HBoxContainer/TypeSelect"]
+layout_mode = 0
+offset_left = 71.0
+offset_top = 8.0
+offset_right = 247.0
+offset_bottom = 23.0
+size_flags_horizontal = 4
+text = "Please select your character"
+
+[node name="Label2" type="Label" parent="Container/HBoxContainer/TypeSelect"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 105.0
+offset_right = 313.0
+offset_bottom = 166.0
+size_flags_horizontal = 4
+autowrap_mode = 2
+
+[node name="TypeToStats" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_vcvte")]
+position = Vector2(303, 88)
+
+[node name="TypeToStatsArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/TypeToStats"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/TypeToStats/TypeToStatsArea2D"]
+shape = SubResource("CircleShape2D_vcvte")
+
+[node name="PopularCharacterTypeIcon" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_pbpip")]
+position = Vector2(62, 79)
+
+[node name="PopularArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/PopularCharacterTypeIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/PopularCharacterTypeIcon/PopularArea2D"]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_vy0xg")
+
+[node name="NerdyCharacterTypeIcon" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_pbpip")]
+position = Vector2(95, 79)
+
+[node name="NerdyArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/NerdyCharacterTypeIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/NerdyCharacterTypeIcon/NerdyArea2D"]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_vy0xg")
+
+[node name="JockCharacterTypeIcon" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_pbpip")]
+position = Vector2(127, 79)
+
+[node name="JockArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/JockCharacterTypeIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/JockCharacterTypeIcon/JockArea2D"]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_vy0xg")
+
+[node name="roughCharacterTypeIcon" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_pbpip")]
+position = Vector2(160, 79)
+
+[node name="RoughArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/roughCharacterTypeIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/roughCharacterTypeIcon/RoughArea2D"]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_vy0xg")
+
+[node name="lonerCharacterTypeIcon" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_pbpip")]
+position = Vector2(195, 79)
+
+[node name="LonerArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/lonerCharacterTypeIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/lonerCharacterTypeIcon/LonerArea2D"]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_vy0xg")
+
+[node name="cryBabyCharacterTypeIcon" parent="Container/HBoxContainer/TypeSelect" instance=ExtResource("3_pbpip")]
+position = Vector2(230, 79)
+
+[node name="cryBabyArea2D" type="Area2D" parent="Container/HBoxContainer/TypeSelect/cryBabyCharacterTypeIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/TypeSelect/cryBabyCharacterTypeIcon/cryBabyArea2D"]
+position = Vector2(8, 8)
+shape = SubResource("CircleShape2D_vy0xg")
+
+[node name="StatsSelect" type="Panel" parent="Container/HBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+mouse_filter = 1
+
+[node name="strText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 49.0
+offset_right = 94.0
+offset_bottom = 64.0
+text = "STR:"
+
+[node name="strPlusIcon" parent="Container/HBoxContainer/StatsSelect/strText" instance=ExtResource("5_2eon5")]
+position = Vector2(67, 8)
+
+[node name="strPlusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/strText/strPlusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/strText/strPlusIcon/strPlusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="strMinusIcon" parent="Container/HBoxContainer/StatsSelect/strText" instance=ExtResource("6_4hwpe")]
+position = Vector2(37, 8)
+
+[node name="strMinusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/strText/strMinusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/strText/strMinusIcon/strMinusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="strValue" type="Label" parent="Container/HBoxContainer/StatsSelect/strText"]
+layout_mode = 0
+offset_left = 46.0
+offset_right = 60.0
+offset_bottom = 15.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="agiText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 62.0
+offset_right = 83.0
+offset_bottom = 77.0
+text = "AGI:"
+
+[node name="agiPlusIcon" parent="Container/HBoxContainer/StatsSelect/agiText" instance=ExtResource("5_2eon5")]
+position = Vector2(67, 8)
+
+[node name="agiPlusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/agiText/agiPlusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/agiText/agiPlusIcon/agiPlusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="agiMinusIcon" parent="Container/HBoxContainer/StatsSelect/agiText" instance=ExtResource("6_4hwpe")]
+position = Vector2(37, 8)
+
+[node name="agiMinusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/agiText/agiMinusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/agiText/agiMinusIcon/agiMinusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="agiValue" type="Label" parent="Container/HBoxContainer/StatsSelect/agiText"]
+layout_mode = 0
+offset_left = 46.0
+offset_right = 60.0
+offset_bottom = 15.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="perText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 76.0
+offset_right = 101.0
+offset_bottom = 91.0
+text = "PER:"
+
+[node name="perPlusIcon" parent="Container/HBoxContainer/StatsSelect/perText" instance=ExtResource("5_2eon5")]
+position = Vector2(67, 8)
+
+[node name="perPlusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/perText/perPlusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/perText/perPlusIcon/perPlusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="perMinusIcon" parent="Container/HBoxContainer/StatsSelect/perText" instance=ExtResource("6_4hwpe")]
+position = Vector2(37, 8)
+
+[node name="perMinusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/perText/perMinusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/perText/perMinusIcon/perMinusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="perValue" type="Label" parent="Container/HBoxContainer/StatsSelect/perText"]
+layout_mode = 0
+offset_left = 46.0
+offset_right = 60.0
+offset_bottom = 15.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="smaText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 90.0
+offset_right = 101.0
+offset_bottom = 105.0
+text = "SMA:"
+
+[node name="smaPlusIcon" parent="Container/HBoxContainer/StatsSelect/smaText" instance=ExtResource("5_2eon5")]
+position = Vector2(67, 8)
+
+[node name="smaPlusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/smaText/smaPlusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/smaText/smaPlusIcon/smaPlusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="smaMinusIcon" parent="Container/HBoxContainer/StatsSelect/smaText" instance=ExtResource("6_4hwpe")]
+position = Vector2(37, 8)
+
+[node name="smaMinusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/smaText/smaMinusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/smaText/smaMinusIcon/smaMinusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="smaValue" type="Label" parent="Container/HBoxContainer/StatsSelect/smaText"]
+layout_mode = 0
+offset_left = 46.0
+offset_right = 60.0
+offset_bottom = 15.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="touText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 104.0
+offset_right = 101.0
+offset_bottom = 119.0
+text = "TOU:"
+
+[node name="touPlusIcon" parent="Container/HBoxContainer/StatsSelect/touText" instance=ExtResource("5_2eon5")]
+position = Vector2(67, 8)
+
+[node name="touPlusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/touText/touPlusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/touText/touPlusIcon/touPlusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="touMinusIcon" parent="Container/HBoxContainer/StatsSelect/touText" instance=ExtResource("6_4hwpe")]
+position = Vector2(37, 8)
+
+[node name="touMinusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/touText/touMinusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/touText/touMinusIcon/touMinusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="touValue" type="Label" parent="Container/HBoxContainer/StatsSelect/touText"]
+layout_mode = 0
+offset_left = 46.0
+offset_right = 60.0
+offset_bottom = 15.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="chaText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 118.0
+offset_right = 101.0
+offset_bottom = 133.0
+text = "CHA:"
+
+[node name="chaPlusIcon" parent="Container/HBoxContainer/StatsSelect/chaText" instance=ExtResource("5_2eon5")]
+position = Vector2(67, 8)
+
+[node name="chaPlusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/chaText/chaPlusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/chaText/chaPlusIcon/chaPlusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="chaMinusIcon" parent="Container/HBoxContainer/StatsSelect/chaText" instance=ExtResource("6_4hwpe")]
+position = Vector2(37, 8)
+
+[node name="chaMinusArea2D" type="Area2D" parent="Container/HBoxContainer/StatsSelect/chaText/chaMinusIcon"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Container/HBoxContainer/StatsSelect/chaText/chaMinusIcon/chaMinusArea2D"]
+shape = SubResource("CircleShape2D_2eon5")
+
+[node name="chaValue" type="Label" parent="Container/HBoxContainer/StatsSelect/chaText"]
+layout_mode = 0
+offset_left = 46.0
+offset_right = 60.0
+offset_bottom = 15.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="pointsText" type="Label" parent="Container/HBoxContainer/StatsSelect"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 35.0
+offset_right = 95.0
+offset_bottom = 50.0
+text = "Stat Points:"
+
+[node name="pointsValue" type="Label" parent="Container/HBoxContainer/StatsSelect/pointsText"]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 1.0
+offset_right = 82.0
+offset_bottom = 16.0
+text = "20"
+horizontal_alignment = 1
+
+[node name="16x16Selector" parent="." instance=ExtResource("4_vy0xg")]
+position = Vector2(-18, 0)
+
+[node name="StatsToType" parent="." instance=ExtResource("6_4cmnb")]
+position = Vector2(335, 88)
+
+[node name="StatsToTypeArea2D" type="Area2D" parent="StatsToType"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StatsToType/StatsToTypeArea2D"]
+shape = SubResource("CircleShape2D_vcvte")
+
+[node name="NextIcon" parent="." instance=ExtResource("3_vcvte")]
+position = Vector2(630, 87)
+
+[node name="ClickBlockTimer" type="Timer" parent="."]
+wait_time = 0.075
+one_shot = true
+autostart = true
+
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/TypeToStats/TypeToStatsArea2D" to="." method="_on_type_to_stats_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/PopularCharacterTypeIcon/PopularArea2D" to="." method="_on_popular_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/NerdyCharacterTypeIcon/NerdyArea2D" to="." method="_on_nerdy_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/JockCharacterTypeIcon/JockArea2D" to="." method="_on_jock_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/roughCharacterTypeIcon/RoughArea2D" to="." method="_on_rough_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/lonerCharacterTypeIcon/LonerArea2D" to="." method="_on_loner_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/TypeSelect/cryBabyCharacterTypeIcon/cryBabyArea2D" to="." method="_on_cry_baby_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/strText/strPlusIcon/strPlusArea2D" to="." method="_on_str_plus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/strText/strMinusIcon/strMinusArea2D" to="." method="_on_str_minus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/agiText/agiPlusIcon/agiPlusArea2D" to="." method="_on_agi_plus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/agiText/agiMinusIcon/agiMinusArea2D" to="." method="_on_agi_minus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/perText/perPlusIcon/perPlusArea2D" to="." method="_on_per_plus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/perText/perMinusIcon/perMinusArea2D" to="." method="_on_per_minus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/smaText/smaPlusIcon/smaPlusArea2D" to="." method="_on_sma_plus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/smaText/smaMinusIcon/smaMinusArea2D" to="." method="_on_sma_minus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/touText/touPlusIcon/touPlusArea2D" to="." method="_on_tou_plus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/touText/touMinusIcon/touMinusArea2D" to="." method="_on_tou_minus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/chaText/chaPlusIcon/chaPlusArea2D" to="." method="_on_cha_plus_area_2d_input_event"]
+[connection signal="input_event" from="Container/HBoxContainer/StatsSelect/chaText/chaMinusIcon/chaMinusArea2D" to="." method="_on_cha_minus_area_2d_input_event"]
+[connection signal="timeout" from="ClickBlockTimer" to="." method="_on_click_block_timer_timeout"]

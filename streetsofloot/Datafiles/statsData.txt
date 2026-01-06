@@ -1,0 +1,74 @@
+{
+	"NERDY": {
+		"physicalGrowth": 4,
+		"psychicGrowth": 3,
+		"skillGrowth": 2,
+		"perception": 8,
+		"strength": 6,
+		"initiative": 10,
+		"agility": 8,
+		"smartness": 12,
+		"toughness": 6,
+		"charm": 4
+	},
+	"POPULAR": {
+		"physicalGrowth": 4,
+		"psychicGrowth": 2,
+		"skillGrowth": 3,
+		"perception": 10,
+		"strength": 6,
+		"initiative": 10,
+		"agility": 8,
+		"smartness": 8,
+		"toughness": 6,
+		"charm": 12
+	},
+	"ROUGH": {
+		"physicalGrowth": 3,
+		"psychicGrowth": 4,
+		"skillGrowth": 2,
+		"perception": 6,
+		"strength": 10,
+		"initiative": 8,
+		"agility": 8,
+		"smartness": 6,
+		"toughness": 12,
+		"charm": 8
+	},
+	"JOCK": {
+		"physicalGrowth": 2,
+		"psychicGrowth": 4,
+		"skillGrowth": 3,
+		"perception": 6,
+		"strength": 12,
+		"initiative": 8,
+		"agility": 10,
+		"smartness": 6,
+		"toughness": 10,
+		"charm": 8
+	},
+	"LONER": {
+		"physicalGrowth": 3,
+		"psychicGrowth": 3,
+		"skillGrowth": 3,
+		"perception": 12,
+		"strength": 6,
+		"initiative": 10,
+		"agility": 8,
+		"smartness": 10,
+		"toughness": 8,
+		"charm": 6
+	},
+	"CRY_BABY": {
+		"physicalGrowth": 4,
+		"psychicGrowth": 4,
+		"skillGrowth": 2,
+		"perception": 10,
+		"strength": 8,
+		"initiative": 6,
+		"agility": 8,
+		"smartness": 6,
+		"toughness": 6,
+		"charm": 6
+	}
+}

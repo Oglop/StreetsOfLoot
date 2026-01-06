@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://di3gj65p6r0qn"]
+
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="1_sqei6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cck0j"]
+atlas = ExtResource("1_sqei6")
+region = Rect2(0, 160, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mfr7y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cck0j")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="16x16Selector" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(15, 15)
+sprite_frames = SubResource("SpriteFrames_mfr7y")

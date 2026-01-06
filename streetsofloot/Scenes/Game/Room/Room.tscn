@@ -1,0 +1,28 @@
+[gd_scene load_steps=8 format=3 uid="uid://cio3g7flf0mt4"]
+
+[ext_resource type="PackedScene" uid="uid://btk06fq6y0goy" path="res://Scenes/Player/Player.tscn" id="1_t8ifb"]
+[ext_resource type="PackedScene" uid="uid://cbengh03ed3wt" path="res://Scenes/Player/CameraPoint.tscn" id="2_6p6k7"]
+[ext_resource type="PackedScene" uid="uid://snmpa6bnmivm" path="res://Scenes/Player/Camera.tscn" id="3_bmqo0"]
+[ext_resource type="PackedScene" uid="uid://phkdr01pcsbe" path="res://Scenes/Handlers/RoomHandler.tscn" id="4_6p6k7"]
+[ext_resource type="PackedScene" uid="uid://ci4hn6n2y8fwv" path="res://Scenes/Enemies/Enemy.tscn" id="5_bmqo0"]
+[ext_resource type="PackedScene" uid="uid://dtr012yu5dokn" path="res://Scenes/Player/LookMarker.tscn" id="6_espox"]
+[ext_resource type="Script" uid="uid://d3quxt7m3dy2j" path="res://Scripts/Player/lookMarker.gd" id="7_bd1pq"]
+
+[node name="Room" type="Node2D"]
+
+[node name="RoomHandler" parent="." instance=ExtResource("4_6p6k7")]
+
+[node name="Player" parent="." instance=ExtResource("1_t8ifb")]
+
+[node name="CameraPoint" parent="Player" instance=ExtResource("2_6p6k7")]
+position = Vector2(8, 0)
+
+[node name="Camera" parent="Player/CameraPoint" instance=ExtResource("3_bmqo0")]
+offset = Vector2(8, 8)
+
+[node name="Enemy" parent="." instance=ExtResource("5_bmqo0")]
+position = Vector2(128, 0)
+
+[node name="LookMarker" parent="." instance=ExtResource("6_espox")]
+animation = &"look"
+script = ExtResource("7_bd1pq")

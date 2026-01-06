@@ -1,0 +1,11 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://c2wn4hgv4y8u"]
+
+[ext_resource type="FontFile" uid="uid://koxuk1kjyhoa" path="res://Media/Fonts/Cairopixel-G3DeP.ttf" id="1_a8c6p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a8c6p"]
+bg_color = Color(0.16206557, 0.1620656, 0.16206548, 1)
+
+[resource]
+default_font = ExtResource("1_a8c6p")
+default_font_size = 16
+Panel/styles/panel = SubResource("StyleBoxFlat_a8c6p")

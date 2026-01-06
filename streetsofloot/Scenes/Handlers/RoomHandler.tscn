@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://phkdr01pcsbe"]
+
+[ext_resource type="Script" uid="uid://dx1jw80uldsc5" path="res://Scripts/Handlers/roomHandler.gd" id="1_jfq6j"]
+[ext_resource type="PackedScene" uid="uid://cgu40om6e1cas" path="res://Scenes/Game/Room/CityTiles.tscn" id="2_yog6q"]
+
+[node name="RoomHandler" type="Node2D"]
+script = ExtResource("1_jfq6j")
+
+[node name="CityTiles" parent="." instance=ExtResource("2_yog6q")]

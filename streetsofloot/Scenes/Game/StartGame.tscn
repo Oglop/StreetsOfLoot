@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://r00kfkwlqdm6"]
+
+[ext_resource type="Script" uid="uid://dt7r4a4wumm6k" path="res://Scripts/Game/startGame.gd" id="1_rvmi5"]
+
+[node name="StartGame" type="TileMapLayer"]
+script = ExtResource("1_rvmi5")

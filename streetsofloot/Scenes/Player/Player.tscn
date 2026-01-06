@@ -1,0 +1,116 @@
+[gd_scene load_steps=8 format=3 uid="uid://btk06fq6y0goy"]
+
+[ext_resource type="Script" uid="uid://8ugd3u13qovj" path="res://Scripts/Player/player.gd" id="1_s0eop"]
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="2_ft8w5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h54ih"]
+atlas = ExtResource("2_ft8w5")
+region = Rect2(0, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ude3g"]
+atlas = ExtResource("2_ft8w5")
+region = Rect2(16, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmcll"]
+atlas = ExtResource("2_ft8w5")
+region = Rect2(32, 64, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4wape"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h54ih")
+}],
+"loop": true,
+"name": &"nerdy",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ude3g")
+}],
+"loop": true,
+"name": &"popular",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmcll")
+}],
+"loop": true,
+"name": &"rough",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ft8w5"]
+size = Vector2(5, 5)
+
+[node name="Player" type="Node2D"]
+script = ExtResource("1_s0eop")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_4wape")
+animation = &"rough"
+offset = Vector2(8, 8)
+
+[node name="RightCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightCheck"]
+position = Vector2(24, 8)
+rotation = 0.0174533
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="RightUpperCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightUpperCheck"]
+position = Vector2(24, -8)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="UpperCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="UpperCheck"]
+position = Vector2(8, -8)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="LeftUpperCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftUpperCheck"]
+position = Vector2(-8, -8)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="LeftCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftCheck"]
+position = Vector2(-8, 8)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="LeftDownCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftDownCheck"]
+position = Vector2(-8, 24)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="DownCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DownCheck"]
+position = Vector2(8, 24)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="DownRightCheck" type="Area2D" parent="."]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DownRightCheck"]
+position = Vector2(24, 24)
+shape = SubResource("RectangleShape2D_ft8w5")
+
+[node name="TurnInputBlock" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="timeout" from="TurnInputBlock" to="." method="_on_turn_input_block_timeout"]

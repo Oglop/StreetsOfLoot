@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3 uid="uid://bktda48io8on5"]
+
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="1_2ajjt"]
+[ext_resource type="Script" uid="uid://b6vmwc3l5ldly" path="res://Scripts/Effects/gas.gd" id="1_eydqk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_remoc"]
+atlas = ExtResource("1_2ajjt")
+region = Rect2(192, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qdb1"]
+atlas = ExtResource("1_2ajjt")
+region = Rect2(208, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_msb4d"]
+atlas = ExtResource("1_2ajjt")
+region = Rect2(224, 144, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p5tc6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_remoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qdb1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_msb4d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="Gas" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_p5tc6")
+autoplay = "default"
+frame_progress = 0.538069
+offset = Vector2(8, 8)
+script = ExtResource("1_eydqk")

@@ -1,0 +1,8 @@
+{
+	"CHARACTER_CREATION_NERDY_DESCRIPTION": "This kid has the best grades, good with technology and overall pretty clever.",
+	"CHARACTER_CREATION_POPULAR_DESCRIPTION": "This kid is among the most popular in school, never misses a rumor and is fluent is social media",
+	"CHARACTER_CREATION_JOCK_DESCRIPTION": "This kid is loves execising and is a reliable member in any sports team.",
+	"CHARACTER_CREATION_LONER_DESCRIPTION": "This kid never seem to say the right thing usualy spening breaks alone.",
+	"CHARACTER_CREATION_ROUGH_DESCRIPTION": "This kid comes from some rough upbringing.",
+	"CHARACTER_CREATION_CRY_BABY_DESCRIPTION": "This kid always seem nervous, anxious and everything seems to crush the kids world.",
+}

@@ -1,0 +1,96 @@
+[gd_scene load_steps=12 format=3 uid="uid://dtr012yu5dokn"]
+
+[ext_resource type="Texture2D" uid="uid://b67jmh15l71mq" path="res://Media/Images/Sprite-0001.png" id="1_l7cow"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfy6o"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(48, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dc10p"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(64, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_roy7g"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(80, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_anf05"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(96, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dmwpt"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(112, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vq6rd"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(128, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qapd"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(0, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xj8th"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(16, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qimgu"]
+atlas = ExtResource("1_l7cow")
+region = Rect2(32, 96, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_exghy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfy6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dc10p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfy6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_roy7g")
+}],
+"loop": true,
+"name": &"aim",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_anf05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dmwpt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_anf05")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vq6rd")
+}],
+"loop": true,
+"name": &"area",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qapd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xj8th")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qimgu")
+}],
+"loop": true,
+"name": &"look",
+"speed": 4.0
+}]
+
+[node name="LookMarker" type="AnimatedSprite2D"]
+z_index = 10
+sprite_frames = SubResource("SpriteFrames_exghy")
+animation = &"area"
+offset = Vector2(8, 8)
